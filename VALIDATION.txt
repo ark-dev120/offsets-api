@@ -1,0 +1,13 @@
+JSON: valid
+Canonical game IDs: 11
+pubgm | PUBGm | version 4.7 | parsed numeric constants 335
+free-fire-max-arm64 | FREE FIRE MAX | version arm64-v8a | parsed numeric constants 150
+roblox | Roblox | version lates | parsed numeric constants 45
+robrun | RobRun | version 0.7.3.407136029 | parsed numeric constants 157
+cs2 | CS2 | version 1.0 | parsed numeric constants 125
+rust | Rust | version 26898638 | parsed numeric constants 48
+free-fire-max-arm32 | Free Fire MAX | version ARM32 (armeabi-v7a) | parsed numeric constants 159
+free-fire-india-arm32 | Free Fire India | version  ARM32 (armeabi-v7a) OB 56 | parsed numeric constants 161
+free-fire-india-arm64 | Free Fire India | version  ARM64 (arm64-v8a) | parsed numeric constants 150
+free-fire-arm32 | Free Fire | version ARM32 (armeabi-v7a) | parsed numeric constants 140
+free-fire-global-arm64 | Free Fire (Global) | version  ARM64 (arm64-v8a) | parsed numeric constants 141
