@@ -1,24 +1,28 @@
 # HX Offset API
 
-## Requirements
-- Node.js 18+
+Node.js 18+ / Express API. The API reads `games.json` and extracts numeric constants from each game's `offsets_source` C/C++ text when an `offsets` object is not provided.
 
-## Install and run
+## Run locally
+
 ```bash
 npm install
 npm start
 ```
 
-Server listens on port 3000 by default. Set `PORT` to change it.
+Render settings:
+- Runtime: Node
+- Build command: `npm install`
+- Start command: `npm start`
 
 ## Endpoints
+
 - `GET /` — API status
-- `GET /api/offsets/games` — list game IDs
-- `GET /offsets?game=rust&search=World` — search offsets
-- `GET /api/offsets?game=rust&search=World` — same search route
+- `GET /api/offsets/games` — list game IDs and names
+- `GET /api/offsets?game=PUBGm` — all parsed PUBG Mobile constants
+- `GET /api/offsets?game=PUBGm&search=GameState` — search constants
+- `GET /offsets?game=PUBGm` — alias route
+- `GET /getdump/PUBGm` — full parsed dump response
 
-`search` is optional. If omitted, all offsets for that game are returned.
+Game matching is case-insensitive and accepts `PUBG`, `PUBGm`, and `PUBGMobile` for the PUBGm entry.
 
-## Add offsets
-Edit `games.json`. Use lowercase IDs for game keys, e.g. `rust`.
-The ten included entries are placeholders; offset objects are empty until you add verified data.
+The API only returns data present in `games.json`; it does not generate or verify game offsets.
